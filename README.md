@@ -6,3 +6,5 @@ Packages used (as of 12/8/2026):
     -mirdata
     -torch
     -torchaudio
+    -soundfile
+    -pretty_midi
